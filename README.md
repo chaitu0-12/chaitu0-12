@@ -233,6 +233,6 @@ Machine Learning | Data Analytics | Computer Vision | NLP | AI Solutions
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%"/>
 
-**✨ Made with 💙 by Vadapalli Chaitanya**
+
 
 </div>
