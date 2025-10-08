@@ -130,7 +130,7 @@ Machine Learning | Data Analytics | Computer Vision | NLP | AI Solutions
 <td width="33%" valign="top">
 
 ### 💬 AI Chatbot with NLP
-**Python | NLP | Regex**
+**Python | | Regex**
 
 - 🤖 Advanced conversational AI
 - 🛡️ Content filtering system
@@ -156,14 +156,8 @@ Machine Learning | Data Analytics | Computer Vision | NLP | AI Solutions
 <img src="https://github-readme-stats.vercel.app/api?username=chaitu0-12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&count_private=true" alt="GitHub Stats" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=chaitu0-12&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaitu0-12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&langs_count=8&hide=jupyter%20notebook,html,css&custom_title=Most%20Used%20Languages" alt="Top Languages" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaitu0-12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&langs_count=8&hide=jupyter%20notebook,powershell,roff,solidity,makefile,shell,batchfile&custom_title=Most%20Used%20Languages" alt="Top Languages" width="49%" />
 <img src="https://github-profile-trophy.vercel.app/?username=chaitu0-12&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=4&row=2" alt="GitHub Trophies" width="49%" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chaitu0-12&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF" alt="Contribution Graph" width="98%" />
 
 </div>
 
@@ -202,16 +196,6 @@ Machine Learning | Data Analytics | Computer Vision | NLP | AI Solutions
 
 <div align="center">
 
-## 📈 Contribution Activity
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chaitu0-12&theme=tokyonight" alt="Contribution Details" width="98%" />
-
-</div>
-
----
-
-<div align="center">
-
 ## 🤝 Let's Connect & Collaborate!
 
 <p>
@@ -232,7 +216,5 @@ Machine Learning | Data Analytics | Computer Vision | NLP | AI Solutions
 ### 🌟 Show some ❤️ by starring repositories you find interesting!
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%"/>
-
-
 
 </div>
