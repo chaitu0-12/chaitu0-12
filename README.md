@@ -149,48 +149,12 @@ Machine Learning | Data Analytics | Computer Vision | NLP | AI Solutions
 
 ---
 
-<div align="center">
-
-## 📊 GitHub Statistics
-
-<img src="https://github-readme-stats.vercel.app/api?username=chaitu0-12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&count_private=true" alt="GitHub Stats" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=chaitu0-12&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaitu0-12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&langs_count=8&hide=jupyter%20notebook,powershell,roff,solidity,makefile,shell,batchfile&custom_title=Most%20Used%20Languages" alt="Top Languages" width="49%" />
-<img src="https://github-profile-trophy.vercel.app/?username=chaitu0-12&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=4&row=2" alt="GitHub Trophies" width="49%" />
-
-</div>
 
 ---
 
-<div align="center">
 
-## 🎯 Current Focus
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+Production-Ready+ML+Models;Exploring+Computer+Vision+%26+NLP;ML+Model+Deployment+%26+Optimization;Contributing+to+Open+Source+ML+Projects;Researching+Advanced+ML+Algorithms" alt="Current Focus" />
 
-</div>
-
-<table align="center">
-<tr>
-<td align="center" width="25%">
-<img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="60px"/>
-<br><strong>Machine Learning</strong>
-</td>
-<td align="center" width="25%">
-<img src="https://media.giphy.com/media/LMt9638dO8dftAjtco/giphy.gif" width="60px"/>
-<br><strong>Computer Vision</strong>
-</td>
-<td align="center" width="25%">
-<img src="https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif" width="60px"/>
-<br><strong>NLP & AI</strong>
-</td>
-<td align="center" width="25%">
-<img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="60px"/>
-<br><strong>Data Science</strong>
-</td>
-</tr>
-</table>
 
 ---
 
@@ -213,7 +177,6 @@ Machine Learning | Data Analytics | Computer Vision | NLP | AI Solutions
 
 <div align="center">
 
-### 🌟 Show some ❤️ by starring repositories you find interesting!
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%"/>
 
